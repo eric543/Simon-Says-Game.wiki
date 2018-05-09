@@ -1,7 +1,7 @@
-# Eric Liang
-# ICEN 150
-# 5/8/18
-# Simon Says Write Up
+## Eric Liang
+## ICEN 150
+## 5/8/18
+## Simon Says Write Up
 
 **MY CODE DOES NOT WORK FULLY**
 In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
