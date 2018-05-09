@@ -42,15 +42,15 @@ can help you find where exactly the problem is and get it fixed.
 
 ![](PARTS.PNG)
 
-While making the project, I didn’t have much problems with the wiring as I did with the code. The wiring from the Arduino to the breadboard was straight forward. 
+While making the project, I didnâ€™t have much problems with the wiring as I did with the code. The wiring from the Arduino to the breadboard was straight forward. 
 I mostly followed steps one and two to get the lights working and buttons working. 
-My main issue with the coding part was getting the randomizer’s pattern to be recorded into an array. My plan to getting the levels to increment was presented in the code.
+My main issue with the coding part was getting the randomizerâ€™s pattern to be recorded into an array. My plan to getting the levels to increment was presented in the code.
 
 ![](q.PNG)
 
 I was going to use a nested loop to make the levels harder as the user keeps getting the answers correct. 
 The first part of the code was to make the max level 20. The second part was to increment the level by one each time. 
-When I tried to store the patterns to an array, I couldn’t get the answer to compare. 
+When I tried to store the patterns to an array, I couldnâ€™t get the answer to compare. 
 The overall experience of building the game was fun and exciting. I find it interesting that you can turn a bunch of parts into so many different games and functions.
 The game was really tough game for me to put together. I think another problem I ran into was the language Arduino uses. I learned Java for the past two semesters. Even though
 both C/C++ is similar to Java, I feel like if I knew how to code with C/C++, making the code for the Simon Says Game would have been a lot easier.
