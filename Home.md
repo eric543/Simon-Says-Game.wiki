@@ -30,7 +30,10 @@ Arduino. They also allow you to debug your code to make sure that nothing is wro
 ![](FRITZING.PNG)
 
 In the schematic diagram made in Frizting.org, this is the full schematic diagram of the design with the breadboard and Arduino made for the project. 
-In total, I used three LEDs, three buttons, three resistors of 330?, three resistors of 10K?, and a speaker. 
+In total, I used three LEDs, three buttons, three resistors of 330?, three resistors of 10K?, and a speaker. Frizting is a unique application that you can download. 
+It is similar to TinkerCad but different in a lot of ways. With Frizting, you can do schematic diagrams of your wiring, breadboard, and Arduino. 
+You can also see if your wiring is bad from the schematic diagram that they provide in the application. If you were to miss a wire for a button, looking at the schematic diagram 
+can help you find where exactly the problem is and get it fixed.
 
 ![](PARTS.PNG)
 
@@ -43,3 +46,4 @@ My main issue with the coding part was getting the randomizer’s pattern to be re
 I was going to use a nested loop to make the levels harder as the user keeps getting the answers correct. 
 The first part of the code was to make the max level 20. The second part was to increment the level by one each time. 
 When I tried to store the patterns to an array, I couldn’t get the answer to compare. 
+The overall experience of building the game was fun and exciting. I find it interesting that you can turn a bunch of parts into so many different games and functions.
