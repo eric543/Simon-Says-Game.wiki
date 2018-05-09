@@ -3,7 +3,7 @@
 ### 5/8/18
 ### Simon Says Write Up
 
-**MY CODE DOES NOT WORK FULLY**
+# **MY CODE DOES NOT WORK FULLY**
 In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
 The user is then supposed to press the buttons that corresponds to the color that was randomly generated. 
 If the user were to get the pattern wrong, the Arduino will blink all the colors and make a sound that means that the pattern the user inputted was incorrect. 
