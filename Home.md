@@ -1,7 +1,29 @@
-In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
+	In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
 The user is then supposed to press the buttons that corresponds to the color that was randomly generated. 
 If the user were to get the pattern wrong, the Arduino will blink all the colors and make a sound that means that the pattern the user inputted was incorrect. 
 If the user were to get the pattern correct, the Arduino will put the input into an array and compare it to the random generated colors. 
 The Arduino will then take the array and copy the same pattern, but this time, it will add an additional random color. 
 The game will progressively get harder as the user continues to input correct answers. Each color that is displayed will make a different sound. 
+
 ![](qq.PNG)
+
+The code was harder than I expected it to be. I first had to label each button and LED light to a pin on the Arduino. 
+I made it so that the buttons are all input pins and the LED lights are all output pins. I set the button pins to pin 2, 3, and 4. 
+I set the LED pins to pin 11, 12, 13. I set the buzzer sound to pin 8. 
+
+![](q.PNG)
+
+The random seed line was the random generator that gave the colors in the beginning of the game. When the randomizer picks a number from 1-3, it makes its own unique sound. 
+In the void loop statement, I made the buttons correspond to the color of the output. 
+
+![](TINKERCAD.PNG)
+
+This is the wiring for the Simon Says Game. As explained earlier about the code, all the buttons and LEDs are connected to different pins on the Arduino. 
+The speaker is connected to at the bottom so different sounds could made when the lights turn on or when the user inputs the wrong answer. 
+
+![](TINKERCADBLINK.PNG)
+
+This is how TinkerCad looks like when the LED lights show. Some of the advantages of using TinkerCad is that they allow you to build everything before you go wiring it on the 
+Arduino. They also allow you to debug your code to make sure that nothing is wrong with it. 
+
+![](FRITZING.PNG)
