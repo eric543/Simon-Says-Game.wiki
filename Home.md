@@ -1,4 +1,5 @@
-	In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
+**MY CODE DOES NOT WORK FULLY**
+In the project of Simon Says Game, we had to program the Arduino to give a random pattern of three colors. 
 The user is then supposed to press the buttons that corresponds to the color that was randomly generated. 
 If the user were to get the pattern wrong, the Arduino will blink all the colors and make a sound that means that the pattern the user inputted was incorrect. 
 If the user were to get the pattern correct, the Arduino will put the input into an array and compare it to the random generated colors. 
@@ -27,3 +28,8 @@ This is how TinkerCad looks like when the LED lights show. Some of the advantage
 Arduino. They also allow you to debug your code to make sure that nothing is wrong with it. 
 
 ![](FRITZING.PNG)
+
+In the schematic diagram made in Frizting.org, this is the full schematic diagram of the design with the breadboard and Arduino made for the project. 
+In total, I used three LEDs, three buttons, three resistors of 330?, three resistors of 10K?, and a speaker. 
+
+![](PARTS.PNG)
