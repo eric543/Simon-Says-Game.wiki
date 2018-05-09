@@ -33,3 +33,13 @@ In the schematic diagram made in Frizting.org, this is the full schematic diagra
 In total, I used three LEDs, three buttons, three resistors of 330?, three resistors of 10K?, and a speaker. 
 
 ![](PARTS.PNG)
+
+While making the project, I didn’t have much problems with the wiring as I did with the code. The wiring from the Arduino to the breadboard was straight forward. 
+I mostly followed steps one and two to get the lights working and buttons working. 
+My main issue with the coding part was getting the randomizer’s pattern to be recorded into an array. My plan to getting the levels to increment was presented in the code.
+
+![](q.PNG)
+
+I was going to use a nested loop to make the levels harder as the user keeps getting the answers correct. 
+The first part of the code was to make the max level 20. The second part was to increment the level by one each time. 
+When I tried to store the patterns to an array, I couldn’t get the answer to compare. 
